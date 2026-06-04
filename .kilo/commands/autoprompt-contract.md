@@ -1,5 +1,6 @@
 ---
 description: AutoPrompt contract interview
+agent: autoprompt-contractor
 ---
 
 # AutoPrompt Contract Interview
