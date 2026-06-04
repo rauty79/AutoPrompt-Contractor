@@ -1,0 +1,19 @@
+# OS/editor noise
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Generated local outputs
+.autoprompt/contracts/
+.autoprompt/designs/
+
+# Build/test artifacts if this project grows tools later
+bin/
+obj/
+node_modules/
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
